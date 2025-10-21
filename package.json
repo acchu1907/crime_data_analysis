@@ -1,0 +1,54 @@
+{
+  "name": "crime-analysis-system",
+  "version": "1.0.0",
+  "description": "Advanced Crime Data Analysis System with Big Data Analytics Simulation",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "generate-data": "python data_generator.py",
+    "build": "echo 'No build process required - static files'",
+    "test": "echo 'Open index.html in browser for testing'",
+    "deploy": "echo 'Upload files to your web server or hosting platform'"
+  },
+  "keywords": [
+    "crime-analysis",
+    "big-data",
+    "apache-spark",
+    "hadoop",
+    "hive",
+    "data-visualization",
+    "predictive-analytics",
+    "law-enforcement",
+    "chart-js",
+    "csv-processing"
+  ],
+  "author": "Crime Analysis System Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/crime-analysis-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/crime-analysis-system/issues"
+  },
+  "homepage": "https://github.com/your-username/crime-analysis-system#readme",
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=12.0.0",
+    "python": ">=3.6.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "files": [
+    "index.html",
+    "styles.css", 
+    "app.js",
+    "README.md",
+    "data_generator.py"
+  ]
+}
